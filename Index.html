@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoOBD – Privatumo politika / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0B0E13;
+      --card: #121720;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #E6ECF2;
+      --muted: #94A3B8;
+      --teal: #2DD4BF;
+      --sky: #38BDF8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 28px 16px 64px;
+    }
+    main { max-width: 820px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand span { color: var(--teal); }
+    nav a {
+      color: var(--sky);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-left: 14px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 22px; margin: 0 0 8px; color: var(--teal); }
+    h2 { font-size: 16px; margin: 20px 0 8px; color: #F8FAFC; }
+    p, li { color: #CBD5E1; font-size: 14.5px; margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 6px 0 12px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: #0B0E13;
+      color: var(--sky);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    a { color: var(--sky); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">Auto<span>OBD</span></div>
+      <nav>
+        <a href="#lt">Lietuvių k.</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <section id="lt">
+      <h1>Privatumo politika</h1>
+      <div class="meta">Paskutinį kartą atnaujinta: 2026-12-26 · Paketas: <code>lt.autoobd.app</code></div>
+
+      <p><strong>AutoOBD</strong> yra automobilio OBD-II diagnostikos, baterijos stebėsenos ir elektromobilio garso sintezės programėlė. Ji sukurta taip, kad visi duomenys būtų apdorojami <strong>tik jūsų įrenginyje</strong> – mes nerenkame, nesaugome ir nesiunčiame jokių asmens ar automobilio duomenų į išorinius serverius.</p>
+
+      <h2>1. Kokie duomenys renkami</h2>
+      <p>AutoOBD <strong>nerenka</strong> jokių asmens duomenų, neturi vartotojo paskyrų, reklamos SDK ar analizės / sekimo įrankių.</p>
+
+      <h2>2. Kodėl prašoma leidimų</h2>
+      <ul>
+        <li><strong>Bluetooth</strong> (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_SCAN</code> su <code>neverForLocation</code>, Android ≤11: <code>BLUETOOTH</code>, <code>BLUETOOTH_ADMIN</code>) – tik prisijungimui prie jūsų fizinio ELM327 / OBD-II adapterio.</li>
+        <li><strong>Wi-Fi ir tinklas</strong> (<code>INTERNET</code>, <code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>) – tik vietiniam TCP ryšiui su Wi-Fi ELM327 adapteriu (pvz., <code>192.168.0.10:35000</code>). Programėlė nesijungia prie išorinių serverių.</li>
+        <li><strong>Vieta / GPS</strong> (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) – pasirenkamas leidimas, naudojamas <strong>tik programėlei veikiant ekrane (foreground)</strong> greičio ir pagreičio apskaičiavimui garso režimui, kai nėra OBD greičio signalo (taip pat Bluetooth paieškai Android ≤11 versijose). Fono vietos leidimas (<code>ACCESS_BACKGROUND_LOCATION</code>) nenaudojamas. Koordinates apdorojame tik laikinai atmintyje – jos nesaugomos ir niekur nesiunčiamos.</li>
+        <li><strong>Garso failų pasirinkimas</strong> – naudojamas standartinis sistemos failų rinkiklis (Storage Access Framework), todėl programėlė mato tik tuos failus, kuriuos pats pasirenkate.</li>
+      </ul>
+
+      <h2>3. Vietinis duomenų saugojimas</h2>
+      <p>Programėlės nustatymai (kalba, ryšio parametrai, pasirinktas automobilio modelis, garso profiliai ir klaidų istorija) saugomi tik vietiniuose įrenginio nustatymuose (<code>SharedPreferences</code>). Programėlėje išjungta atsarginė debesų kopija (<code>allowBackup="false"</code>).</p>
+
+      <h2>4. Duomenų ištrynimas</h2>
+      <p>Klaidų istoriją ir įkeltus garso profilius galite ištrinti pačioje programėlėje. Norėdami pašalinti visus vietinius duomenis, išvalykite programėlės saugyklą Android nustatymuose arba pašalinkite programėlę.</p>
+
+      <h2>5. Kontaktai</h2>
+      <p>Jei turite klausimų dėl privatumo politikos, susisiekite el. paštu: <a href="mailto:vaidisok.dev@gmail.com">vaidisok.dev@gmail.com</a>.</p>
+    </section>
+
+    <section id="en">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Last updated: 2026-12-26 · Package: <code>lt.autoobd.app</code></div>
+
+      <p><strong>AutoOBD</strong> is a vehicle OBD-II diagnostics, battery monitoring, and EV sound synthesizer app. It is built to process all data <strong>strictly on your device</strong> — we do not collect, store, or transmit any personal or vehicle data to external servers.</p>
+
+      <h2>1. Data Collected</h2>
+      <p>AutoOBD collects <strong>no personal data</strong>. The app has no user accounts, no advertising SDKs, and no analytics or tracking libraries.</p>
+
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><strong>Bluetooth</strong> (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, Android ≤11: <code>BLUETOOTH</code>, <code>BLUETOOTH_ADMIN</code>) — used solely to connect to your physical ELM327 / OBD-II adapter.</li>
+        <li><strong>Wi-Fi &amp; Network</strong> (<code>INTERNET</code>, <code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>) — used solely for local TCP communication with a Wi-Fi ELM327 adapter (e.g., <code>192.168.0.10:35000</code>). The app does not communicate with external servers.</li>
+        <li><strong>Location / GPS</strong> (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) — optional permission used <strong>only in the foreground</strong> to derive speed and acceleration for the Sound mode when OBD speed is unavailable (and for Bluetooth scanning on Android ≤11). Background location (<code>ACCESS_BACKGROUND_LOCATION</code>) is not requested. Location values are processed temporarily in memory and never saved or shared.</li>
+        <li><strong>Custom Audio Files</strong> — selected through Android's standard Storage Access Framework document picker; the app only accesses files you explicitly choose.</li>
+      </ul>
+
+      <h2>3. Local Storage</h2>
+      <p>Preferences (language, adapter connection settings, selected vehicle profile, sound presets, and fault code history) are stored locally in <code>SharedPreferences</code> on your device. Cloud backup is disabled (<code>allowBackup="false"</code>).</p>
+
+      <h2>4. Data Deletion</h2>
+      <p>You can delete fault history and custom audio entries inside the app. To remove all local data, clear the app's storage in Android settings or uninstall the app.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, contact: <a href="mailto:vaidisok.dev@gmail.com">vaidisok.dev@gmail.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
